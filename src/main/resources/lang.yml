@@ -1,0 +1,4 @@
+empty_list: "&f无"
+plugin_reload: "&a插件已重载"
+missing_args: "&c缺少参数"
+permission_denied: "&4缺少权限"

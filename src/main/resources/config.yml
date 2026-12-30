@@ -1,0 +1,13 @@
+State:
+  Defaults:
+    #状态是否默认在死亡后消除
+    ExpireAfterDeath: true
+    #状态默认情况下每tick减少的值
+    NaturalDecrease: 1
+DisabledWorlds: []
+#异步运行所用线程池
+ThreadPool:
+  #线程池大小
+  Size: 8
+  #线程存活时间
+  KeepAlive: 300000
